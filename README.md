@@ -39,8 +39,6 @@ Esta separación hace el código más fácil de mantener y de probar, porque cad
 2. Ábrelo en Android Studio.
 3. Sincroniza Gradle y ejecuta la app en un emulador o dispositivo físico.
 
-<<<<<<< HEAD
-=======
 ## Descargar e instalar el APK
 
 Puedes descargar el APK firmado desde la sección de
@@ -54,7 +52,6 @@ Puedes descargar el APK firmado desde la sección de
 Todos los datos se guardan localmente en el dispositivo, sin depender de
 conexión a internet.
 
->>>>>>> refactor-v2
 ## Estado del proyecto
 
 En desarrollo.

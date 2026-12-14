@@ -39,6 +39,19 @@ Esta separación hace el código más fácil de mantener y de probar, porque cad
 2. Ábrelo en Android Studio.
 3. Sincroniza Gradle y ejecuta la app en un emulador o dispositivo físico.
 
+## Descargar e instalar el APK
+
+Puedes descargar el APK firmado desde la sección de
+[Releases](https://github.com/bueno6824/FinanzasApp/releases) del repositorio.
+
+1. Descarga el archivo `app-release.apk` de la release más reciente.
+2. Ábrelo en tu dispositivo Android.
+3. Si Android muestra un aviso de fuente desconocida, permite la
+   instalación: es normal en apps distribuidas fuera de Google Play.
+
+Todos los datos se guardan localmente en el dispositivo, sin depender de
+conexión a internet.
+
 ## Estado del proyecto
 
 En desarrollo.
